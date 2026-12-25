@@ -1,0 +1,113 @@
+{
+  "workloads": 300,
+  "processes_per_workload": 20,
+  "context_switch_ticks": 1,
+  "algorithms": {
+    "FCFS": {
+      "avg_waiting": 77.61,
+      "avg_response": 77.61,
+      "avg_turnaround": 89.09,
+      "max_waiting": 154.67,
+      "context_switches": 19,
+      "cpu_utilisation": 0.89
+    },
+    "SJF": {
+      "avg_waiting": 34.07,
+      "avg_response": 34.07,
+      "avg_turnaround": 45.56,
+      "max_waiting": 136.14,
+      "context_switches": 19,
+      "cpu_utilisation": 0.89
+    },
+    "SRTF": {
+      "avg_waiting": 21.66,
+      "avg_response": 16.33,
+      "avg_turnaround": 33.15,
+      "max_waiting": 143.56,
+      "context_switches": 25.15,
+      "cpu_utilisation": 0.86
+    },
+    "RR(q=4)": {
+      "avg_waiting": 56.65,
+      "avg_response": 17.74,
+      "avg_turnaround": 68.13,
+      "max_waiting": 182.8,
+      "context_switches": 58.87,
+      "cpu_utilisation": 0.77
+    },
+    "Priority": {
+      "avg_waiting": 78.72,
+      "avg_response": 78.72,
+      "avg_turnaround": 90.2,
+      "max_waiting": 188.7,
+      "context_switches": 19,
+      "cpu_utilisation": 0.89
+    },
+    "Priority-preemptive": {
+      "avg_waiting": 75.73,
+      "avg_response": 69.03,
+      "avg_turnaround": 87.21,
+      "max_waiting": 195.94,
+      "context_switches": 22.55,
+      "cpu_utilisation": 0.87
+    },
+    "MLFQ": {
+      "avg_waiting": 49.85,
+      "avg_response": 6.48,
+      "avg_turnaround": 61.33,
+      "max_waiting": 176.85,
+      "context_switches": 44.74,
+      "cpu_utilisation": 0.81
+    }
+  },
+  "rr_quantum_sweep": {
+    "1": {
+      "avg_waiting": 98.82,
+      "avg_response": 10.3,
+      "avg_turnaround": 110.3,
+      "max_waiting": 325.73,
+      "context_switches": 196.62,
+      "cpu_utilisation": 0.54
+    },
+    "2": {
+      "avg_waiting": 69.41,
+      "avg_response": 12.82,
+      "avg_turnaround": 80.9,
+      "max_waiting": 231.15,
+      "context_switches": 104.31,
+      "cpu_utilisation": 0.67
+    },
+    "4": {
+      "avg_waiting": 56.65,
+      "avg_response": 17.74,
+      "avg_turnaround": 68.13,
+      "max_waiting": 182.8,
+      "context_switches": 58.87,
+      "cpu_utilisation": 0.77
+    },
+    "8": {
+      "avg_waiting": 52.05,
+      "avg_response": 25.82,
+      "avg_turnaround": 63.53,
+      "max_waiting": 156.75,
+      "context_switches": 36.29,
+      "cpu_utilisation": 0.83
+    },
+    "16": {
+      "avg_waiting": 55.65,
+      "avg_response": 37.67,
+      "avg_turnaround": 67.13,
+      "max_waiting": 142.35,
+      "context_switches": 26.29,
+      "cpu_utilisation": 0.86
+    },
+    "32": {
+      "avg_waiting": 63.82,
+      "avg_response": 53.02,
+      "avg_turnaround": 75.3,
+      "max_waiting": 136.18,
+      "context_switches": 21.72,
+      "cpu_utilisation": 0.88
+    }
+  }
+}
